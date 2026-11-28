@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185066195189",
+    "project_id": "practicaautenticacioncorteza",
+    "storage_bucket": "practicaautenticacioncorteza.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185066195189:android:7e06cbd92a2c3ff6c21dbc",
+        "android_client_info": {
+          "package_name": "cortez.angel.practicaautenticacioncorteza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdT2J3yrgtbufAE9FfTksLrMTaYBCnIbs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
